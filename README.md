@@ -1,4 +1,4 @@
-# DS5 Bridge
+# DualSense_L
 
 <p align="center">
   <img src="assets/controllers/ds5-bridge_mark.png" width="180" alt="DS5 Bridge mark">
